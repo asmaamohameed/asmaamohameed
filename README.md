@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Asmaa Mohamed 👋</h1>
-<p align="center"><b>Full-Stack Software Developer · SaaS & Backend Systems · Laravel · Next.js</b></p>
+<p align="center"><b>Full-Stack Software Engineer · Laravel · Next.js</b></p>
 <p align="center">
 I design and ship SaaS products and production backends end to end: multi-tenant architecture, secure APIs, payments, and the dashboards on top.<br/>
 Right now I'm building <b>SmileOS</b>, a multi-tenant clinic management SaaS for dental practices.
