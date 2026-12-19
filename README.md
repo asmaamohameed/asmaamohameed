@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Asmaa Mohamed 👋</h1>
-<p align="center"><b>Software Developer · Backend (PHP / Laravel) · Full-Stack with React & Next.js</b></p>
+<p align="center"><b>Full-Stack Software Developer · SaaS & Backend Systems · Laravel · Next.js</b></p>
 <p align="center">
-Backend developer specializing in PHP and Laravel, building secure, well-tested business systems and growing into full-stack with React and Next.js.<br/>
-Right now I'm building <b>SmileOS</b>, a multi-tenant clinic management platform for dental practices.
+I design and ship SaaS products and production backends end to end: multi-tenant architecture, secure APIs, payments, and the dashboards on top.<br/>
+Right now I'm building <b>SmileOS</b>, a multi-tenant clinic management SaaS for dental practices.
 </p>
 <p align="center">📍 6th of October, Giza, Egypt · Remote / Hybrid</p>
 
@@ -34,6 +34,7 @@ Right now I'm building <b>SmileOS</b>, a multi-tenant clinic management platform
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![PHPUnit](https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 **Databases**&nbsp;
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -68,23 +69,55 @@ Right now I'm building <b>SmileOS</b>, a multi-tenant clinic management platform
 
 ---
 
-### 🚀 Featured projects
+### 🚀 Products & platforms
 
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| **SmileOS** | Arabic-first, multi-tenant SaaS for dental clinics: appointments, patient files and X-rays, per-tooth treatment plans, installment billing and a daily cash drawer, with per-staff permissions. | Laravel API · Next.js · TypeScript | [Live site](https://smile-os-landing-page.vercel.app) · [Landing code](https://github.com/asmaamohameed/SmileOS_Landing_Page) |
-| **School Management CRM** | Decoupled CRM for a school sales pipeline: schools, contacts, field visits, follow-ups and tasks. | Laravel 12 · Sanctum · Next.js 16 · React 19 | [Code](https://github.com/asmaamohameed/School-mangement-system) |
-| **Appointment Management API** | REST API for doctors, availability slots and patient bookings, with tests and a Postman collection. | Node.js · Express · SQLite | [Code](https://github.com/asmaamohameed/appointment-management--system) |
-| **Full-Stack E-commerce** | Product listing, product details and cart, built as a full-stack assessment. | React · TypeScript · PHP | [Live](https://scandiweb-fullstack-task.vercel.app) · [Code](https://github.com/asmaamohameed/Scandiweb-Fullstack-Task-) |
+#### 🦷 SmileOS: multi-tenant SaaS for dental clinics
+<a href="https://smile-os-landing-page.vercel.app/en"><img src="https://img.shields.io/badge/Live-smileos-2EA44F?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
+![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### 🌐 Client websites
+Arabic-first clinic system that runs a whole dental practice, from booking to closing the daily cash drawer.
+- **Multi-tenancy**: every clinic is fully isolated, enforced in the API with global scopes and covered by tests.
+- **Roles and permissions**: owner, doctor and receptionist, with per-staff permissions.
+- **Clinical**: patient files, X-ray attachments, and a per-tooth odontogram with treatment plans.
+- **Money**: invoices, partial and installment payments, balances, and a daily cash drawer.
+- **Operations**: inventory with low-stock alerts, a full audit log, and subscription plans with trials.
+- **Architecture**: Laravel 12 API (Sanctum, Reverb) and a Next.js dashboard, built on a shared *clinic core* so new medical specialties ship as separate products.
 
-Fast, SEO-ready marketing sites for local businesses, live on Vercel:
+#### 💚 Hasanat: online charity & Zakat platform · *backend*
+<a href="https://hasanat.org"><img src="https://img.shields.io/badge/Live-hasanat.org-2EA44F?style=flat-square&logo=googlechrome&logoColor=white" alt="Live"/></a>
+![Laravel](https://img.shields.io/badge/Laravel_11-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)
+![Swagger](https://img.shields.io/badge/OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
-- **Tees Auto Body & Paint of Henderson**: [live](https://tees-auto-body-paint-of-henderson.vercel.app) · [code](https://github.com/asmaamohameed/Tees-Auto-Body-Paint-of-Henderson)
-- **True Colors Auto Body & Collision Center**: [live](https://truecolorsautobodycollisioncenter.vercel.app/) · [code](https://github.com/asmaamohameed/TrueColorsAutoBodyCollisionCenterLLC)
-- **Master Auto Collision**: [live](https://master-auto-collision.vercel.app/) · [code](https://github.com/asmaamohameed/MasterAutoCollision)
-- **Landscaping business**: [live](https://landscapingwebsite-gilt.vercel.app) · [code](https://github.com/asmaamohameed/LandScaping-website)
+I built the backend of a live donation platform for Zakat, Sadaqah and emergency relief.
+- One-time and recurring donations through PayPal, plus a Zakat calculator.
+- Projects and causes, a blog, public impact statistics, and a full admin API.
+- Social login with Google, Facebook and Apple, using Laravel Sanctum and Socialite.
+- Content in English, Arabic and French, with API docs in OpenAPI (Swagger).
+
+#### 🗂️ Onshur Portal: bilingual admin & operations portal
+<a href="https://onshur-portal.vercel.app"><img src="https://img.shields.io/badge/Live-onshur--portal-2EA44F?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+Admin dashboard for running programs, users and content.
+- Role-based access, dynamic forms and categories, and a knowledge base.
+- Scheduled and automated notifications through Firebase Cloud Functions.
+- Action-based activity logging and system settings, in English and Arabic.
+
+---
+
+### 🧩 More projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**School Management CRM**](https://github.com/asmaamohameed/School-mangement-system) | Decoupled CRM for a school sales pipeline: schools, contacts, field visits, follow-ups and tasks. | Laravel 12 · Sanctum · Next.js 16 · React 19 |
+| [**Appointment Management API**](https://github.com/asmaamohameed/appointment-management--system) | REST API for doctors, availability slots and patient bookings, with tests and a Postman collection. | Node.js · Express · SQLite |
 
 ---
 
